@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "259431247467",
+    "project_id": "projetointegrador-1d86f",
+    "storage_bucket": "projetointegrador-1d86f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259431247467:android:ac882440df809e5d2b8b2e",
+        "android_client_info": {
+          "package_name": "com.example.projetointegrador"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1abAkMFh7ZaZyu5x2H_lUMI36YRsczL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
